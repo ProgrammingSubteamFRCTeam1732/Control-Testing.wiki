@@ -9,3 +9,11 @@ Here I am just going to list chief delphi posts and other resources useful to th
 [Moving towards better driver control](https://www.chiefdelphi.com/forums/showthread.php?p=1688807#post1688807)
 
 [Website to test controllers](http://html5gamepad.com/)
+
+[CheesyDrive 2016](https://github.com/Team254/FRC-2016-Public/blob/28163d40c86d01e09a8866fffe3f272bf5387c99/src/com/team254/frc2016/CheesyDriveHelper.java)
+
+[CheesyDrive 2015](https://github.com/Team254/FRC-2015/blob/bb03fa5146c8611eead83fe8056ac74a20e1f651/src/com/team254/frc2015/CheesyDriveHelper.java)
+
+[CheesyDrive 2014](https://github.com/Team254/FRC-2014/blob/5b91f5824c2d62e144af9ed563d2c42ea030f22f/src/com/team254/frc2014/CheesyDriveHelper.java)
+
+[GTA V Controls](http://www.pantherproducts.co.uk/posts/gta-v-controls-3/)
