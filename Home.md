@@ -23,3 +23,9 @@ Here I am just going to list chief delphi posts and other resources useful to th
 [Ether Linear Interpolated Arcade](http://www.chiefdelphi.com/media/papers/download/3495)
 
 [Discussion of programming Arcade Driving](https://www.chiefdelphi.com/forums/showthread.php?p=1240254#post1240254)
+
+[Collection of Ether driving control media](https://www.chiefdelphi.com/media/papers/2661)
+
+[More Arcade vs Tank and Arcade Implementation discussion](https://www.chiefdelphi.com/forums/showthread.php?t=125759)
+
+[Even More Tank vs Arcade Stuff](https://www.chiefdelphi.com/forums/showthread.php?t=133468)
